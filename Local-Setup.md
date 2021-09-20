@@ -5,7 +5,7 @@
    1. ![Screen Shot 2019-07-03 at 3 02 24 PM](https://user-images.githubusercontent.com/48221165/60618315-d927b900-9da3-11e9-9486-ea346697c954.png)
 
 5. git checkout the project: `git clone git@github.com:sezar-gantous/menu-viewer.git`
-6. Make sure that you're not running anything on port 3100
+6. Make sure that you're not running anything on port `3100` and `8888`
 7. Create a `.env` file in the root add the following
    1. `REACT_APP_MenuDB_API=http://localhost:8888` 
 
